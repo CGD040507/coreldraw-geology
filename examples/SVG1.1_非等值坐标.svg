@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="60mm" height="40mm" viewBox="0 0 600 400">
+  <rect x="80" y="60" width="440" height="280" fill="#ebecde"/>
+  <path d="M 110,230 Q 210,220 300,170 T 480,130" stroke="#355551" stroke-width="4.5" fill="none"/>
+  <text x="130" y="170" font-family="SimSun" font-size="30">地层  界线</text>
+</svg>

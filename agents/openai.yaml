@@ -1,0 +1,4 @@
+interface:
+  display_name: "CorelDRAW 2024 地质制图与清绘"
+  short_description: "清绘地质图件、修订可编辑 CDR，并按原始资料与论文栏宽校对成图"
+  default_prompt: "请用 $coreldraw-geology 按我提供的原图和修改意见完成清绘，交付可编辑的 CorelDRAW 2024 图件和校样。"
